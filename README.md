@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2470-removing-stars-from-a-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2470-removing-stars-from-a-string) |
 | [2551-apply-operations-to-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2551-apply-operations-to-an-array) |
 | [3226-minimum-number-game](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3226-minimum-number-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3811-reverse-degree-of-a-string) |
 ## String
 |  |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3195-separate-black-and-white-balls](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3195-separate-black-and-white-balls) |
 | [3275-minimum-number-of-pushes-to-type-word-i](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3275-minimum-number-of-pushes-to-type-word-i) |
 | [3405-count-the-number-of-special-characters-ii](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3405-count-the-number-of-special-characters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3811-reverse-degree-of-a-string) |
 ## Sliding Window
 |  |
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2470-removing-stars-from-a-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
