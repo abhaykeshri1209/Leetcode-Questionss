@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0990-satisfiability-of-equality-equations](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0990-satisfiability-of-equality-equations) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 | [1297-maximum-number-of-balloons](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1297-maximum-number-of-balloons) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1297-maximum-number-of-balloons](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1297-maximum-number-of-balloons) |
 | [1319-unique-number-of-occurrences](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1319-unique-number-of-occurrences) |
 | [1370-count-number-of-nice-subarrays](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1370-count-number-of-nice-subarrays) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1468-check-if-n-and-its-double-exist](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1468-check-if-n-and-its-double-exist) |
 | [1635-number-of-good-pairs](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1635-number-of-good-pairs) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1798-max-number-of-k-sum-pairs) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0461-hamming-distance) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1610-xor-operation-in-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1610-xor-operation-in-an-array) |
 ## Recursion
 |  |
@@ -777,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0207-course-schedule) |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -842,4 +846,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1192-critical-connections-in-a-network) |
+## Rolling Hash
+|  |
+| ------- |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+## Hash Function
+|  |
+| ------- |
+| [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 <!---LeetCode Topics End-->
