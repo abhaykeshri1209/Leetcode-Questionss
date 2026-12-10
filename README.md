@@ -598,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-possible-bipartition](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0922-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1073-number-of-enclaves](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1073-number-of-enclaves) |
+| [1192-critical-connections-in-a-network](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1380-number-of-closed-islands](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1380-number-of-closed-islands) |
 | [1753-path-with-minimum-effort](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1753-path-with-minimum-effort) |
@@ -679,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0990-satisfiability-of-equality-equations) |
 | [0997-find-the-town-judge](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0997-find-the-town-judge) |
+| [1192-critical-connections-in-a-network](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1325-path-with-maximum-probability](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1325-path-with-maximum-probability) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -828,4 +830,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
