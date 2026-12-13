@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2038-nearest-exit-from-entrance-in-maze](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2038-nearest-exit-from-entrance-in-maze) |
 | [2058-concatenation-of-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2058-concatenation-of-array) |
+| [2059-minimum-operations-to-convert-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2059-minimum-operations-to-convert-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2102-find-the-middle-index-in-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2102-find-the-middle-index-in-array) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2132-convert-1d-array-into-2d-array) |
@@ -665,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1971-find-if-path-exists-in-graph) |
 | [2038-nearest-exit-from-entrance-in-maze](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2038-nearest-exit-from-entrance-in-maze) |
+| [2059-minimum-operations-to-convert-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2059-minimum-operations-to-convert-number) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
