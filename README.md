@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3799-unique-3-digit-even-numbers](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3799-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3842-toggle-light-bulbs) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4256-construct-uniform-parity-array-i](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/4256-construct-uniform-parity-array-i) |
 | [4284-smallest-stable-index-i](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/4285-smallest-stable-index-ii) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-running-sum-of-1d-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1603-running-sum-of-1d-array) |
 | [1833-find-the-highest-altitude](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2102-find-the-middle-index-in-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4284-smallest-stable-index-i](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/4285-smallest-stable-index-ii) |
 ## Design
