@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2320-find-all-k-distant-indices-in-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2320-find-all-k-distant-indices-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2388-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2551-apply-operations-to-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2551-apply-operations-to-an-array) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1950-sign-of-the-product-of-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2469-convert-the-temperature](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2469-convert-the-temperature) |
 | [2481-strictly-palindromic-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2481-strictly-palindromic-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2608-count-the-digits-that-divide-a-number) |
 | [2752-sum-multiples](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/2752-sum-multiples) |
 | [3275-minimum-number-of-pushes-to-type-word-i](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/3275-minimum-number-of-pushes-to-type-word-i) |
