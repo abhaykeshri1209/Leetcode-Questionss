@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0200-number-of-islands) |
@@ -571,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0085-maximal-rectangle) |
+| [0152-maximum-product-subarray](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0338-counting-bits) |
 | [0542-01-matrix](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0678-valid-parenthesis-string) |
