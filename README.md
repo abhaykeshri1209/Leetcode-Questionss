@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0303-range-sum-query-immutable) |
+| [0416-partition-equal-subset-sum](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -576,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0085-maximal-rectangle) |
 | [0152-maximum-product-subarray](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0338-counting-bits) |
+| [0416-partition-equal-subset-sum](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0678-valid-parenthesis-string) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -900,4 +902,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/abhaykeshri1209/Leetcode-Questionss/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
